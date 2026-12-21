@@ -1,0 +1,6 @@
+{
+  "name": "SmartSight – Intelligent Assistive Spectacles",
+  "description": "Unified accessibility-focused companion platform for SmartSight assistive spectacles supporting Arduino Uno, ESP32, and Verilog hardware modes with shared data processing, voice alerts, obstacle history, and demonstration mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
